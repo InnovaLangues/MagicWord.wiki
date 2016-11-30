@@ -1,0 +1,3 @@
+l'objectif findWord consiste à trouver une forme dans la grille à l'aide d'un indice. Si l'option est activée lors de la création de l'objectif, trouver une forme partageant un lemme avec la forme à trouver est suffisant. 
+
+Pour les [parties massives](Massive), le créateur de la partie choisi lui même l'indice. En [défi](Défi), les objectifs findword générés vont piocher une définition sur le wiktionary
