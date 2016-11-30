@@ -1,0 +1,1 @@
+Une manche est principalement définie par son type ([rush](Rush) ou [conquer](conquer)), une [langue](Langue) et une [grille](Grille). La langue est déterminée par la langue de la [partie](Partie), mais peut être surchargée dans l'éditeur de [partie massive](Partie Massive).
