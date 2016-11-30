@@ -1,0 +1,1 @@
+Une manche rush consiste à faire le plus de points possibles dans le temps imparti (2mn) en trouvant des mots dans la grille et en faisant des combos. Les mots plus long rapportent plus de points, et certaines lettres valent plus de points que d'autres, dépendamment de la langue.
