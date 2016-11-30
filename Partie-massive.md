@@ -1,1 +1,3 @@
-.
+Une partie massive est une partie conçue par un utilisateur, en n manche (au moins une) destinée à être jouée par beaucoup de joueurs.
+L'ordre des manche est réagençable, le(s) type des [manches](Manche) est au choix du concepteur, et la [langue](Langue) de la partie est héritée par les manches par défaut, même si le concepteur peut décider de la changer.
+La partie ne sera pas visible par les joueurs tant qu'elle ne sera pas publiée.
