@@ -1,4 +1,4 @@
-# Partie 
+# [Partie](Partie) 
 * [Entrainement](Entrainement)
 * [Défi](Défi)
 * [Massive](Partie massive)
