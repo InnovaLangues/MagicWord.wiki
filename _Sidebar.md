@@ -3,7 +3,7 @@
 * [Défi](Défi)
 * [Massive](Partie massive)
 
-# Manche
+# [Manche](Manche)
 * [Rush](Rush)
 * [Conquer](Conquer)
  * [FindWord](FindWord)
