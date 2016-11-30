@@ -1,11 +1,11 @@
 # Partie 
 * [Entrainement](Entrainement)
-* Défi
-* Massive
+* [Défi](Défi)
+* [Massive](Massive)
 
 # Manche
-* Conquer
- * FindWord
- * Combo
- * Contrainte morpho
-* Rush
+* [Conquer](Conquer)
+ * [FindWord](FindWord)
+ * [Combo](Combo)
+ * [Morpho](Morpho)
+* [Rush](Rush)
