@@ -1,5 +1,5 @@
 # Partie 
-* Entrainement
+* [Entrainement](Entrainement)
 * Défi
 * Massive
 
