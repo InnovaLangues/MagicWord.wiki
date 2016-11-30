@@ -1,7 +1,7 @@
 # Partie 
 * [Entrainement](Entrainement)
 * [Défi](Défi)
-* [Massive](Massive)
+* [Massive](Partie massive)
 
 # Manche
 * [Rush](Rush)
