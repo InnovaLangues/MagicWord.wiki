@@ -1,0 +1,1 @@
+Enchainer des formes issues d'un même lemme
